@@ -1,16 +1,36 @@
-## Hi there 👋
+Hi, I'm Amirreza Javadi 👋
+Backend Developer · Python / Django / Linux
+📍 Qazvin, Iran · 🎓 Computer Engineering student at Islamic Azad University of Qazvin
+I build server-side services with Python and Django, and I live in the Linux terminal. I care about clean, readable code, security from the first line, and automating anything repetitive.
+🌐 Online resume: restless-meadow-374b.amirrezajavadi8383.workers.dev
 
-<!--
-**skipperbarajin/skipperbarajin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ Stack
+!Python
+!Django
+!Django REST Framework
+!PostgreSQL
+!Linux
+!Git
+Python — scripting, automation, backend services
+Django — REST APIs with DRF, real-time features with Channels, ORM
+PostgreSQL — data modeling, queries, migrations
+Linux — server work, bash, CLI tools
+All at intermediate level and deepening through real projects.
 
-Here are some ideas to get you started:
+🚀 Featured project
+linkOra — real-time chat backend
+A chat application backend I built from scratch. Messages arrive instantly over WebSocket; everything else runs through a clean REST API.
+Real-time messaging with Django Channels, membership checked before a socket connects
+One-to-one conversations with no duplicates — each pair of users gets exactly one conversation
+Registration and token login with expiry and rate limiting
+User search and message history with cursor pagination
+Automated tests included
+Django 5.2 · DRF · Channels · WebSocket · PostgreSQL · Daphne
+The repository is currently private while I prepare it for deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Contact
+Email: amirreza.javadi.dev@gmail.com
+Telegram: @AMIR_j404
+Resume: online version
+
+Open to backend opportunities and collaboration.
